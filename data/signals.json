@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:25:34.091Z",
+  "updatedAt": "2026-12-02T14:54:07.611Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 12,
+  "count": 11,
   "signals": [
     {
       "id": "hn-50631791",
@@ -156,22 +156,6 @@
       "createdUtc": 1795037851,
       "tags": [
         "indie"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50447169",
-      "title": "Show HN: A Git friendly open API client",
-      "excerpt": "Hello HN! My team and I have been using Postman, then moved on to Bruno but we still had issues with how it handled environments, workspaces, pre-request authentication, performance on large collections, etc. I decided…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 5,
-      "comments": 0,
-      "url": "https://news.ycombinator.com/item?id=50447169",
-      "externalUrl": "https://github.com/awake-client/awake",
-      "createdUtc": 1794349523,
-      "tags": [
-        "discussion"
       ],
       "quality": 42
     },
