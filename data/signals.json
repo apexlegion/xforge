@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:54:07.611Z",
+  "updatedAt": "2026-12-03T19:19:52.625Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 11,
+  "count": 14,
   "signals": [
     {
       "id": "hn-50631791",
@@ -28,6 +28,23 @@
         "discussion"
       ],
       "quality": 44
+    },
+    {
+      "id": "hn-50733032",
+      "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+      "excerpt": "Hello HN! We’re Leo and Mandeep, founders of Pump Up (  ). Pump Up makes it easy to build fully agentic workflows, specifically for operators in early stage companies. We have been running start-ups for fourteen years,…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 19,
+      "comments": 18,
+      "url": "https://news.ycombinator.com/item?id=50733032",
+      "externalUrl": "https://pumpup.com/",
+      "createdUtc": 1796235160,
+      "tags": [
+        "growth",
+        "startup"
+      ],
+      "quality": 42
     },
     {
       "id": "hn-50582578",
@@ -111,19 +128,35 @@
       "quality": 42
     },
     {
-      "id": "hn-50455964",
-      "title": "Do 9/10 new AI SaaS websites seem like they should be an editor command to you?",
-      "excerpt": "This question is stuck in my head. Thought I would drill a hole and pour it on the floor.",
+      "id": "hn-50721120",
+      "title": "Tell HN: CA starts sales tax on SaaS in 2027",
+      "excerpt": "I feel as this may be underdiscussed right now. CA starts charging sales tax (7.25%+) for SaaS starting in 2027. Every company's software expenses will automatically go up by this much starting next year. I imagine this…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 6,
+      "comments": 0,
+      "url": "https://news.ycombinator.com/item?id=50721120",
+      "externalUrl": null,
+      "createdUtc": 1796159779,
+      "tags": [
+        "saas",
+        "sales"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-50717485",
+      "title": "Ask HN: What side-projects have helped you land a job?",
+      "excerpt": "I'm interested in real experiences from the past, not hypothetical scenarios or opinions. When applying for a job or reaching out to a potential employer, was there a particular side-project in your portfolio that gave…",
       "source": "hackernews",
       "subreddit": "HN",
       "score": 5,
-      "comments": 2,
-      "url": "https://news.ycombinator.com/item?id=50455964",
+      "comments": 1,
+      "url": "https://news.ycombinator.com/item?id=50717485",
       "externalUrl": null,
-      "createdUtc": 1794417976,
+      "createdUtc": 1796144302,
       "tags": [
-        "saas",
-        "ai"
+        "discussion"
       ],
       "quality": 42
     },
@@ -188,6 +221,22 @@
       "createdUtc": 1795627553,
       "tags": [
         "niche"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-50727862",
+      "title": "Show HN: Strata, a Proved Language for Agents",
+      "excerpt": "I've been working a lot with agents as they've become more and more capable over the last year or so and its clear agents have predictable failure modes: they write endless tests that they then update on each PR (thus…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 3,
+      "comments": 3,
+      "url": "https://news.ycombinator.com/item?id=50727862",
+      "externalUrl": "https://strata-lang.dev/",
+      "createdUtc": 1796211738,
+      "tags": [
+        "bootstrap"
       ],
       "quality": 42
     }
