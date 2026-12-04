@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:19:52.625Z",
+  "updatedAt": "2026-12-04T13:01:45.872Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -36,13 +36,29 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 19,
-      "comments": 18,
+      "comments": 19,
       "url": "https://news.ycombinator.com/item?id=50733032",
       "externalUrl": "https://pumpup.com/",
       "createdUtc": 1796235160,
       "tags": [
         "growth",
         "startup"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-50717485",
+      "title": "Ask HN: What side-projects have helped you land a job?",
+      "excerpt": "I'm interested in real experiences from the past, not hypothetical scenarios or opinions. When applying for a job or reaching out to a potential employer, was there a particular side-project in your portfolio that gave…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 9,
+      "comments": 2,
+      "url": "https://news.ycombinator.com/item?id=50717485",
+      "externalUrl": null,
+      "createdUtc": 1796144302,
+      "tags": [
+        "discussion"
       ],
       "quality": 42
     },
@@ -141,22 +157,6 @@
       "tags": [
         "saas",
         "sales"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50717485",
-      "title": "Ask HN: What side-projects have helped you land a job?",
-      "excerpt": "I'm interested in real experiences from the past, not hypothetical scenarios or opinions. When applying for a job or reaching out to a potential employer, was there a particular side-project in your portfolio that gave…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 5,
-      "comments": 1,
-      "url": "https://news.ycombinator.com/item?id=50717485",
-      "externalUrl": null,
-      "createdUtc": 1796144302,
-      "tags": [
-        "discussion"
       ],
       "quality": 42
     },
