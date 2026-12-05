@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:01:45.872Z",
+  "updatedAt": "2026-12-05T00:38:54.166Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 14,
+  "count": 15,
   "signals": [
     {
       "id": "hn-50631791",
@@ -52,7 +52,7 @@
       "excerpt": "I'm interested in real experiences from the past, not hypothetical scenarios or opinions. When applying for a job or reaching out to a potential employer, was there a particular side-project in your portfolio that gave…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 9,
+      "score": 10,
       "comments": 2,
       "url": "https://news.ycombinator.com/item?id=50717485",
       "externalUrl": null,
@@ -108,6 +108,22 @@
       "tags": [
         "growth",
         "startup"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-50765512",
+      "title": "Ask HN: Is building a SaaS business still worth it?",
+      "excerpt": "I am specifically talking about small - medium scale SaaS type online services… it’s so easy to build fully functional web apps with AI, like with a couple prompts to Gemini Neon it was able to build a very damn good…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 6,
+      "comments": 8,
+      "url": "https://news.ycombinator.com/item?id=50765512",
+      "externalUrl": null,
+      "createdUtc": 1796411983,
+      "tags": [
+        "saas"
       ],
       "quality": 42
     },
