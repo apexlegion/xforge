@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:55:34.810Z",
+  "updatedAt": "2026-12-06T17:39:56.957Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -47,6 +47,22 @@
       "quality": 42
     },
     {
+      "id": "hn-50765512",
+      "title": "Ask HN: Is building a SaaS business still worth it?",
+      "excerpt": "I am specifically talking about small - medium scale SaaS type online services… it’s so easy to build fully functional web apps with AI, like with a couple prompts to Gemini Neon it was able to build a very damn good…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 8,
+      "comments": 22,
+      "url": "https://news.ycombinator.com/item?id=50765512",
+      "externalUrl": null,
+      "createdUtc": 1796411983,
+      "tags": [
+        "saas"
+      ],
+      "quality": 42
+    },
+    {
       "id": "hn-50717485",
       "title": "Ask HN: What side-projects have helped you land a job?",
       "excerpt": "I'm interested in real experiences from the past, not hypothetical scenarios or opinions. When applying for a job or reaching out to a potential employer, was there a particular side-project in your portfolio that gave…",
@@ -59,22 +75,6 @@
       "createdUtc": 1796144302,
       "tags": [
         "discussion"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50765512",
-      "title": "Ask HN: Is building a SaaS business still worth it?",
-      "excerpt": "I am specifically talking about small - medium scale SaaS type online services… it’s so easy to build fully functional web apps with AI, like with a couple prompts to Gemini Neon it was able to build a very damn good…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 7,
-      "comments": 20,
-      "url": "https://news.ycombinator.com/item?id=50765512",
-      "externalUrl": null,
-      "createdUtc": 1796411983,
-      "tags": [
-        "saas"
       ],
       "quality": 42
     },
