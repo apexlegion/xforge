@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:39:56.957Z",
+  "updatedAt": "2026-12-06T23:56:30.369Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -52,7 +52,7 @@
       "excerpt": "I am specifically talking about small - medium scale SaaS type online services… it’s so easy to build fully functional web apps with AI, like with a couple prompts to Gemini Neon it was able to build a very damn good…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 8,
+      "score": 10,
       "comments": 22,
       "url": "https://news.ycombinator.com/item?id=50765512",
       "externalUrl": null,
@@ -177,6 +177,22 @@
       "quality": 42
     },
     {
+      "id": "hn-50785846",
+      "title": "Show HN: Every train in Austria and Switzerland in 3D, running on its timetable",
+      "excerpt": "Hey Everyone, my names Mike. This is my side project I've been working on. It's a 3d world of Austria and Switzerland that works in the Browser with every train running in 3d to watch and follow. Realtime, or choose day…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 5,
+      "comments": 2,
+      "url": "https://news.ycombinator.com/item?id=50785846",
+      "externalUrl": "https://world.cyntro.at/",
+      "createdUtc": 1796579543,
+      "tags": [
+        "discussion"
+      ],
+      "quality": 42
+    },
+    {
       "id": "hn-50516186",
       "title": "Ask HN: How are you dealing with AI burnout?",
       "excerpt": "I wonder if anyone else is experiencing the specific type of burnout that comes from working with AI tools. I think there are a couple of reasons that it is different from regular workload burnout. 1. It feels that we…",
@@ -221,22 +237,6 @@
       "createdUtc": 1794900118,
       "tags": [
         "saas"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50644891",
-      "title": "Ask HN: What are your niche, unusual hobbies?",
-      "excerpt": "Title explains it. Of course one could debate what counts as \"unusual\" or \"niche\" but, I'm just curious what the crowd here does outside of work and side-projects.",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 3,
-      "comments": 8,
-      "url": "https://news.ycombinator.com/item?id=50644891",
-      "externalUrl": null,
-      "createdUtc": 1795627553,
-      "tags": [
-        "niche"
       ],
       "quality": 42
     },
