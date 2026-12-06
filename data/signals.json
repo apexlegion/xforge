@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:51:05.294Z",
+  "updatedAt": "2026-12-06T05:55:34.810Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -35,7 +35,7 @@
       "excerpt": "Hello HN! We’re Leo and Mandeep, founders of Pump Up (  ). Pump Up makes it easy to build fully agentic workflows, specifically for operators in early stage companies. We have been running start-ups for fourteen years,…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 19,
+      "score": 20,
       "comments": 19,
       "url": "https://news.ycombinator.com/item?id=50733032",
       "externalUrl": "https://pumpup.com/",
@@ -63,6 +63,22 @@
       "quality": 42
     },
     {
+      "id": "hn-50765512",
+      "title": "Ask HN: Is building a SaaS business still worth it?",
+      "excerpt": "I am specifically talking about small - medium scale SaaS type online services… it’s so easy to build fully functional web apps with AI, like with a couple prompts to Gemini Neon it was able to build a very damn good…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 7,
+      "comments": 20,
+      "url": "https://news.ycombinator.com/item?id=50765512",
+      "externalUrl": null,
+      "createdUtc": 1796411983,
+      "tags": [
+        "saas"
+      ],
+      "quality": 42
+    },
+    {
       "id": "hn-50582578",
       "title": "Show HN: Trichroma, a Platformer of Light",
       "excerpt": "Hi Hackernews! I just wanted to share a game I've made over a few weeks just as a little side project. Of course it was developed using Agents Engineering. The idea of the game though comes from around 10 years ago,…",
@@ -75,22 +91,6 @@
       "createdUtc": 1795210685,
       "tags": [
         "discussion"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50765512",
-      "title": "Ask HN: Is building a SaaS business still worth it?",
-      "excerpt": "I am specifically talking about small - medium scale SaaS type online services… it’s so easy to build fully functional web apps with AI, like with a couple prompts to Gemini Neon it was able to build a very damn good…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 7,
-      "comments": 18,
-      "url": "https://news.ycombinator.com/item?id=50765512",
-      "externalUrl": null,
-      "createdUtc": 1796411983,
-      "tags": [
-        "saas"
       ],
       "quality": 42
     },
