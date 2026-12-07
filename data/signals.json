@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:56:30.369Z",
+  "updatedAt": "2026-12-07T06:54:12.537Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 15,
+  "count": 16,
   "signals": [
     {
       "id": "hn-50631791",
@@ -253,6 +253,22 @@
       "createdUtc": 1796211738,
       "tags": [
         "bootstrap"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-50789145",
+      "title": "If SaaS is dead, what's next?",
+      "excerpt": "Hey. I’ve been reading a lot online that SaaS is dead. In short, code is cheaper than ever, so anyone can now build a full fledged webapp/mobile app, and monetize it as a SaaS. If this is saturated, and cheap, what’s…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 2,
+      "comments": 6,
+      "url": "https://news.ycombinator.com/item?id=50789145",
+      "externalUrl": null,
+      "createdUtc": 1796600759,
+      "tags": [
+        "saas"
       ],
       "quality": 42
     }
