@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:54:12.537Z",
+  "updatedAt": "2026-12-07T22:30:17.897Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 16,
+  "count": 15,
   "signals": [
     {
       "id": "hn-50631791",
@@ -52,8 +52,8 @@
       "excerpt": "I am specifically talking about small - medium scale SaaS type online services… it’s so easy to build fully functional web apps with AI, like with a couple prompts to Gemini Neon it was able to build a very damn good…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 10,
-      "comments": 22,
+      "score": 12,
+      "comments": 25,
       "url": "https://news.ycombinator.com/item?id=50765512",
       "externalUrl": null,
       "createdUtc": 1796411983,
@@ -68,7 +68,7 @@
       "excerpt": "I'm interested in real experiences from the past, not hypothetical scenarios or opinions. When applying for a job or reaching out to a potential employer, was there a particular side-project in your portfolio that gave…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 10,
+      "score": 11,
       "comments": 2,
       "url": "https://news.ycombinator.com/item?id=50717485",
       "externalUrl": null,
@@ -124,6 +124,22 @@
       "tags": [
         "growth",
         "startup"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-50789145",
+      "title": "If SaaS is dead, what's next?",
+      "excerpt": "Hey. I’ve been reading a lot online that SaaS is dead. In short, code is cheaper than ever, so anyone can now build a full fledged webapp/mobile app, and monetize it as a SaaS. If this is saturated, and cheap, what’s…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 5,
+      "comments": 15,
+      "url": "https://news.ycombinator.com/item?id=50789145",
+      "externalUrl": null,
+      "createdUtc": 1796600759,
+      "tags": [
+        "saas"
       ],
       "quality": 42
     },
@@ -193,22 +209,6 @@
       "quality": 42
     },
     {
-      "id": "hn-50516186",
-      "title": "Ask HN: How are you dealing with AI burnout?",
-      "excerpt": "I wonder if anyone else is experiencing the specific type of burnout that comes from working with AI tools. I think there are a couple of reasons that it is different from regular workload burnout. 1. It feels that we…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 5,
-      "comments": 1,
-      "url": "https://news.ycombinator.com/item?id=50516186",
-      "externalUrl": null,
-      "createdUtc": 1794826300,
-      "tags": [
-        "ai"
-      ],
-      "quality": 42
-    },
-    {
       "id": "hn-50552465",
       "title": "I made my first internet moneeeeey and it took me only 6 years",
       "excerpt": "I made my first internet moneeeeey and it took me only 6 years",
@@ -253,22 +253,6 @@
       "createdUtc": 1796211738,
       "tags": [
         "bootstrap"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50789145",
-      "title": "If SaaS is dead, what's next?",
-      "excerpt": "Hey. I’ve been reading a lot online that SaaS is dead. In short, code is cheaper than ever, so anyone can now build a full fledged webapp/mobile app, and monetize it as a SaaS. If this is saturated, and cheap, what’s…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 2,
-      "comments": 6,
-      "url": "https://news.ycombinator.com/item?id=50789145",
-      "externalUrl": null,
-      "createdUtc": 1796600759,
-      "tags": [
-        "saas"
       ],
       "quality": 42
     }
