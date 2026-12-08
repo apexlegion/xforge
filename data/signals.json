@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:30:17.897Z",
+  "updatedAt": "2026-12-08T09:55:17.273Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 15,
+  "count": 14,
   "signals": [
     {
       "id": "hn-50631791",
@@ -53,14 +53,14 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 12,
-      "comments": 25,
+      "comments": 26,
       "url": "https://news.ycombinator.com/item?id=50765512",
       "externalUrl": null,
       "createdUtc": 1796411983,
       "tags": [
         "saas"
       ],
-      "quality": 42
+      "quality": 43
     },
     {
       "id": "hn-50717485",
@@ -134,7 +134,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 5,
-      "comments": 15,
+      "comments": 17,
       "url": "https://news.ycombinator.com/item?id=50789145",
       "externalUrl": null,
       "createdUtc": 1796600759,
@@ -221,22 +221,6 @@
       "createdUtc": 1795037851,
       "tags": [
         "indie"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50528475",
-      "title": "Show HN: Harness for building/cloning SaaS using open-weight models",
-      "excerpt": "Built a codex like harness for non-tech builders to easily clone B2B SaaS using open-weight models. We figured companies are still charging for building software. Software, we think is commoditized. Tokens are cheap,…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 4,
-      "comments": 6,
-      "url": "https://news.ycombinator.com/item?id=50528475",
-      "externalUrl": "https://neander.ai/",
-      "createdUtc": 1794900118,
-      "tags": [
-        "saas"
       ],
       "quality": 42
     },
