@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:15:55.153Z",
+  "updatedAt": "2026-12-09T23:54:01.670Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 14,
+  "count": 15,
   "signals": [
     {
       "id": "hn-50631791",
@@ -209,18 +209,18 @@
       "quality": 42
     },
     {
-      "id": "hn-50552465",
-      "title": "I made my first internet moneeeeey and it took me only 6 years",
-      "excerpt": "I made my first internet moneeeeey and it took me only 6 years",
+      "id": "hn-50644891",
+      "title": "Ask HN: What are your niche, unusual hobbies?",
+      "excerpt": "Title explains it. Of course one could debate what counts as \"unusual\" or \"niche\" but, I'm just curious what the crowd here does outside of work and side-projects.",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 5,
-      "comments": 0,
-      "url": "https://news.ycombinator.com/item?id=50552465",
-      "externalUrl": "https://www.indiehackers.com/post/i-made-my-first-internet-moneeeeeey-and-it-took-me-only-6-years-SACfG3JVCBsDW7yIwU3r",
-      "createdUtc": 1795037851,
+      "score": 3,
+      "comments": 8,
+      "url": "https://news.ycombinator.com/item?id=50644891",
+      "externalUrl": null,
+      "createdUtc": 1795627553,
       "tags": [
-        "indie"
+        "niche"
       ],
       "quality": 42
     },
@@ -237,6 +237,23 @@
       "createdUtc": 1796211738,
       "tags": [
         "bootstrap"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-50823711",
+      "title": "Ask HN: What problems could be solved with $1.5M?",
+      "excerpt": "There was a recent submission about Arcosanti, the concept proto-city in Arizona’s high desert. I’ve driven past this project hundreds of times. I’m interested in the concept, I’ve seen free tickets at the libraries,…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 1,
+      "comments": 6,
+      "url": "https://news.ycombinator.com/item?id=50823711",
+      "externalUrl": null,
+      "createdUtc": 1796829845,
+      "tags": [
+        "growth",
+        "startup"
       ],
       "quality": 42
     }
