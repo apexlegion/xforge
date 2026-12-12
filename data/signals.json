@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:54:48.361Z",
+  "updatedAt": "2026-12-12T02:10:10.325Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -79,18 +79,19 @@
       "quality": 42
     },
     {
-      "id": "hn-50582578",
-      "title": "Show HN: Trichroma, a Platformer of Light",
-      "excerpt": "Hi Hackernews! I just wanted to share a game I've made over a few weeks just as a little side project. Of course it was developed using Agents Engineering. The idea of the game though comes from around 10 years ago,…",
+      "id": "hn-50850112",
+      "title": "We checked 309 \"European\" SaaS products: 84% sit behind a non-EU CDN",
+      "excerpt": "We checked 309 \"European\" SaaS products: 84% sit behind a non-EU CDN",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 8,
-      "comments": 10,
-      "url": "https://news.ycombinator.com/item?id=50582578",
-      "externalUrl": "https://trichroma.namirsab.dev/",
-      "createdUtc": 1795210685,
+      "score": 10,
+      "comments": 1,
+      "url": "https://news.ycombinator.com/item?id=50850112",
+      "externalUrl": "https://certifiedsovereign.eu/software/guides/state-of-eu-saas-sovereignty-2026-h2/",
+      "createdUtc": 1796977245,
       "tags": [
-        "discussion"
+        "saas",
+        "product"
       ],
       "quality": 42
     },
