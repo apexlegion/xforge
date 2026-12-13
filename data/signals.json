@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:10:10.325Z",
+  "updatedAt": "2026-12-13T00:54:04.137Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 15,
+  "count": 14,
   "signals": [
     {
       "id": "hn-50631791",
@@ -238,23 +238,6 @@
       "createdUtc": 1796211738,
       "tags": [
         "bootstrap"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50823711",
-      "title": "Ask HN: What problems could be solved with $1.5M?",
-      "excerpt": "There was a recent submission about Arcosanti, the concept proto-city in Arizona’s high desert. I’ve driven past this project hundreds of times. I’m interested in the concept, I’ve seen free tickets at the libraries,…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 1,
-      "comments": 6,
-      "url": "https://news.ycombinator.com/item?id=50823711",
-      "externalUrl": null,
-      "createdUtc": 1796829845,
-      "tags": [
-        "growth",
-        "startup"
       ],
       "quality": 42
     }
