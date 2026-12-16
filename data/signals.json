@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:09:06.727Z",
+  "updatedAt": "2026-12-16T04:07:00.681Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,24 +11,8 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 14,
+  "count": 13,
   "signals": [
-    {
-      "id": "hn-50631791",
-      "title": "Show HN: Keeping faces and features consistent across 24 AI-driven comic pages",
-      "excerpt": "I created joonoo.art to turn family photos into picture books and comics. I was inspired to do it last summer because my granddaughter was very enthusiastic when I made up stories with her as the hero. It's been a major…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 21,
-      "comments": 29,
-      "url": "https://news.ycombinator.com/item?id=50631791",
-      "externalUrl": "https://joonoo.art/create-comic",
-      "createdUtc": 1795542833,
-      "tags": [
-        "discussion"
-      ],
-      "quality": 44
-    },
     {
       "id": "hn-50733032",
       "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
@@ -96,22 +80,6 @@
       "quality": 42
     },
     {
-      "id": "hn-50627008",
-      "title": "Show HN: We replaced our time tracking SaaS with a Git repository",
-      "excerpt": "TL;DR: - Free and open source, no seat limits. - Some of its features require plans that cost a team of 10 around $1,000/year on Clockify or $2,000/year on Toggl Track. - No backend. Your time entries live in your…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 9,
-      "comments": 0,
-      "url": "https://news.ycombinator.com/item?id=50627008",
-      "externalUrl": "https://github.com/clockoli/clockoli",
-      "createdUtc": 1795521993,
-      "tags": [
-        "saas"
-      ],
-      "quality": 42
-    },
-    {
       "id": "hn-50671974",
       "title": "Ask HN: Isn't it time we promote conversation rather than d*wnr*nking it?",
       "excerpt": "(Apologies for the childish self-censoring, but A) I'm serious about it and B) it kinda drives home my point on its own...) More specifically: why continue the practice of pushing content off the front page that has a…",
@@ -125,6 +93,22 @@
       "tags": [
         "growth",
         "startup"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-50891276",
+      "title": "Show HN: Penultimate, a FOSS note-taking app",
+      "excerpt": "Hi HN, for the past few months I've been working on a note-taking app and wanted to show the progress I've made up until now! Upfront: yes, I let Claude build it, but I've directed quite heavily the overall app design.…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 7,
+      "comments": 0,
+      "url": "https://news.ycombinator.com/item?id=50891276",
+      "externalUrl": "https://github.com/Mischou01/penultimate",
+      "createdUtc": 1797261847,
+      "tags": [
+        "discussion"
       ],
       "quality": 42
     },
@@ -162,22 +146,6 @@
       "quality": 42
     },
     {
-      "id": "hn-50891276",
-      "title": "Show HN: Penultimate, a FOSS note-taking app",
-      "excerpt": "Hi HN, for the past few months I've been working on a note-taking app and wanted to show the progress I've made up until now! Upfront: yes, I let Claude build it, but I've directed quite heavily the overall app design.…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 6,
-      "comments": 0,
-      "url": "https://news.ycombinator.com/item?id=50891276",
-      "externalUrl": "https://github.com/Mischou01/penultimate",
-      "createdUtc": 1797261847,
-      "tags": [
-        "discussion"
-      ],
-      "quality": 42
-    },
-    {
       "id": "hn-50785846",
       "title": "Show HN: Every train in Austria and Switzerland in 3D, running on its timetable",
       "excerpt": "Hey Everyone, my names Mike. This is my side project I've been working on. It's a 3d world of Austria and Switzerland that works in the Browser with every train running in 3d to watch and follow. Realtime, or choose day…",
@@ -190,6 +158,22 @@
       "createdUtc": 1796579543,
       "tags": [
         "discussion"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-50904368",
+      "title": "Stripe data: median SaaS revenue has shrunk every month since October",
+      "excerpt": "Stripe data: median SaaS revenue has shrunk every month since October",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 5,
+      "comments": 0,
+      "url": "https://news.ycombinator.com/item?id=50904368",
+      "externalUrl": "https://mackgrenfell.com/writing/saas-growth-2026",
+      "createdUtc": 1797340089,
+      "tags": [
+        "saas"
       ],
       "quality": 42
     },
@@ -232,7 +216,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 2,
-      "comments": 3,
+      "comments": 4,
       "url": "https://news.ycombinator.com/item?id=50820637",
       "externalUrl": null,
       "createdUtc": 1796810257,
