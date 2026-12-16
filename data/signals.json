@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:07:00.681Z",
+  "updatedAt": "2026-12-16T19:17:30.920Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 13,
+  "count": 12,
   "signals": [
     {
       "id": "hn-50733032",
@@ -174,22 +174,6 @@
       "createdUtc": 1797340089,
       "tags": [
         "saas"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50644891",
-      "title": "Ask HN: What are your niche, unusual hobbies?",
-      "excerpt": "Title explains it. Of course one could debate what counts as \"unusual\" or \"niche\" but, I'm just curious what the crowd here does outside of work and side-projects.",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 3,
-      "comments": 8,
-      "url": "https://news.ycombinator.com/item?id=50644891",
-      "externalUrl": null,
-      "createdUtc": 1795627553,
-      "tags": [
-        "niche"
       ],
       "quality": 42
     },
