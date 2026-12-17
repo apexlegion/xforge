@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:44:33.804Z",
+  "updatedAt": "2026-12-17T15:37:37.808Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,8 +11,25 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 12,
+  "count": 13,
   "signals": [
+    {
+      "id": "hn-50934336",
+      "title": "Do you notice any change in the quality of software around you?",
+      "excerpt": "With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the demand for the software and start resolve longstanding issues with average quality of software around us, do you notice any…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 25,
+      "comments": 67,
+      "url": "https://news.ycombinator.com/item?id=50934336",
+      "externalUrl": null,
+      "createdUtc": 1797507863,
+      "tags": [
+        "growth",
+        "startup"
+      ],
+      "quality": 52
+    },
     {
       "id": "hn-50733032",
       "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
@@ -119,7 +136,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 5,
-      "comments": 18,
+      "comments": 19,
       "url": "https://news.ycombinator.com/item?id=50789145",
       "externalUrl": null,
       "createdUtc": 1796600759,
