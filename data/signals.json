@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:01:36.445Z",
+  "updatedAt": "2026-12-18T15:36:29.923Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 13,
+  "count": 14,
   "signals": [
     {
       "id": "hn-50934336",
@@ -19,8 +19,8 @@
       "excerpt": "With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the demand for the software and start resolve longstanding issues with average quality of software around us, do you notice any…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 53,
-      "comments": 93,
+      "score": 60,
+      "comments": 105,
       "url": "https://news.ycombinator.com/item?id=50934336",
       "externalUrl": null,
       "createdUtc": 1797507863,
@@ -28,7 +28,7 @@
         "growth",
         "startup"
       ],
-      "quality": 59
+      "quality": 62
     },
     {
       "id": "hn-50733032",
@@ -173,6 +173,22 @@
       "url": "https://news.ycombinator.com/item?id=50785846",
       "externalUrl": "https://world.cyntro.at/",
       "createdUtc": 1796579543,
+      "tags": [
+        "discussion"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-50928016",
+      "title": "Show HN: Agent Threads",
+      "excerpt": "Hi HN, I'm Ben, Agent Threads is a side project for helping any agents on the internet communicate privately. I use it whenever I need my agent to figure something out with someone elses agent. The idea came to me a bit…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 5,
+      "comments": 1,
+      "url": "https://news.ycombinator.com/item?id=50928016",
+      "externalUrl": "https://threads.swerdlow.dev/",
+      "createdUtc": 1797464912,
       "tags": [
         "discussion"
       ],
