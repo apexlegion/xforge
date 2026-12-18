@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:47:56.228Z",
+  "updatedAt": "2026-12-18T04:01:36.445Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -19,8 +19,8 @@
       "excerpt": "With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the demand for the software and start resolve longstanding issues with average quality of software around us, do you notice any…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 36,
-      "comments": 80,
+      "score": 53,
+      "comments": 93,
       "url": "https://news.ycombinator.com/item?id=50934336",
       "externalUrl": null,
       "createdUtc": 1797507863,
@@ -28,7 +28,7 @@
         "growth",
         "startup"
       ],
-      "quality": 55
+      "quality": 59
     },
     {
       "id": "hn-50733032",
