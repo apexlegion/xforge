@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:52:28.095Z",
+  "updatedAt": "2026-12-19T20:53:51.011Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -20,7 +20,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 68,
-      "comments": 110,
+      "comments": 111,
       "url": "https://news.ycombinator.com/item?id=50934336",
       "externalUrl": null,
       "createdUtc": 1797507863,
