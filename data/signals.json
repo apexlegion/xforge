@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:37:38.542Z",
+  "updatedAt": "2026-12-19T03:56:57.236Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -19,7 +19,7 @@
       "excerpt": "With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the demand for the software and start resolve longstanding issues with average quality of software around us, do you notice any…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 65,
+      "score": 66,
       "comments": 109,
       "url": "https://news.ycombinator.com/item?id=50934336",
       "externalUrl": null,
@@ -97,19 +97,18 @@
       "quality": 42
     },
     {
-      "id": "hn-50671974",
-      "title": "Ask HN: Isn't it time we promote conversation rather than d*wnr*nking it?",
-      "excerpt": "(Apologies for the childish self-censoring, but A) I'm serious about it and B) it kinda drives home my point on its own...) More specifically: why continue the practice of pushing content off the front page that has a…",
+      "id": "hn-50957706",
+      "title": "Ask HN: What's the best $20/month AI plan out there?",
+      "excerpt": "For personal use, I barely hit the usage limits on ChatGPT Plus ($20/month) plan for general productivity work. This Christmas I'll have more time for side projects and I'm curious if folks have a perspective on the…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 8,
-      "comments": 5,
-      "url": "https://news.ycombinator.com/item?id=50671974",
+      "score": 7,
+      "comments": 8,
+      "url": "https://news.ycombinator.com/item?id=50957706",
       "externalUrl": null,
-      "createdUtc": 1795815854,
+      "createdUtc": 1797629976,
       "tags": [
-        "growth",
-        "startup"
+        "ai"
       ],
       "quality": 42
     },
