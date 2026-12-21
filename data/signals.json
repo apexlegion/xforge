@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:04:07.493Z",
+  "updatedAt": "2026-12-21T18:38:07.198Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -19,8 +19,8 @@
       "excerpt": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 444,
-      "comments": 192,
+      "score": 475,
+      "comments": 209,
       "url": "https://news.ycombinator.com/item?id=50975131",
       "externalUrl": null,
       "createdUtc": 1797760206,
@@ -35,8 +35,8 @@
       "excerpt": "With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the demand for the software and start resolve longstanding issues with average quality of software around us, do you notice any…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 71,
-      "comments": 112,
+      "score": 72,
+      "comments": 114,
       "url": "https://news.ycombinator.com/item?id=50934336",
       "externalUrl": null,
       "createdUtc": 1797507863,
@@ -145,6 +145,22 @@
       "quality": 42
     },
     {
+      "id": "hn-50936654",
+      "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
+      "excerpt": "Hello HN, I haven't been posting here for a few years, since the start-up I co-founded called Froala, the rich text editor, was acquired in 2018. Today I want to ask you to try and give feedback on a new project that I…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 7,
+      "comments": 1,
+      "url": "https://news.ycombinator.com/item?id=50936654",
+      "externalUrl": "https://www.dockazor.com/",
+      "createdUtc": 1797519313,
+      "tags": [
+        "discussion"
+      ],
+      "quality": 42
+    },
+    {
       "id": "hn-50891276",
       "title": "Show HN: Penultimate, a FOSS note-taking app",
       "excerpt": "Hi HN, for the past few months I've been working on a note-taking app and wanted to show the progress I've made up until now! Upfront: yes, I let Claude build it, but I've directed quite heavily the overall app design.…",
@@ -173,22 +189,6 @@
       "createdUtc": 1796600759,
       "tags": [
         "saas"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50936654",
-      "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
-      "excerpt": "Hello HN, I haven't been posting here for a few years, since the start-up I co-founded called Froala, the rich text editor, was acquired in 2018. Today I want to ask you to try and give feedback on a new project that I…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 6,
-      "comments": 1,
-      "url": "https://news.ycombinator.com/item?id=50936654",
-      "externalUrl": "https://www.dockazor.com/",
-      "createdUtc": 1797519313,
-      "tags": [
-        "discussion"
       ],
       "quality": 42
     },
