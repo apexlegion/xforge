@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:07:20.521Z",
+  "updatedAt": "2026-12-21T04:04:07.493Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 17,
+  "count": 18,
   "signals": [
     {
       "id": "hn-50975131",
@@ -19,8 +19,8 @@
       "excerpt": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 367,
-      "comments": 164,
+      "score": 444,
+      "comments": 192,
       "url": "https://news.ycombinator.com/item?id=50975131",
       "externalUrl": null,
       "createdUtc": 1797760206,
@@ -206,6 +206,22 @@
       "tags": [
         "saas",
         "sales"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-50983673",
+      "title": "Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)",
+      "excerpt": "Hello Hacker News, I wanted to share my theory on the future of SaaS and share a project I've been working on for the last year. It is a mixture of a hand-coded and a vibe-coded app. I've been looking at how much…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 5,
+      "comments": 4,
+      "url": "https://news.ycombinator.com/item?id=50983673",
+      "externalUrl": null,
+      "createdUtc": 1797813780,
+      "tags": [
+        "saas"
       ],
       "quality": 42
     },
