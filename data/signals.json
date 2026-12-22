@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:39:25.656Z",
+  "updatedAt": "2026-12-22T16:29:32.577Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 18,
+  "count": 19,
   "signals": [
     {
       "id": "hn-50975131",
@@ -19,8 +19,8 @@
       "excerpt": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 480,
-      "comments": 211,
+      "score": 482,
+      "comments": 212,
       "url": "https://news.ycombinator.com/item?id=50975131",
       "externalUrl": null,
       "createdUtc": 1797760206,
@@ -36,7 +36,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 72,
-      "comments": 114,
+      "comments": 116,
       "url": "https://news.ycombinator.com/item?id=50934336",
       "externalUrl": null,
       "createdUtc": 1797507863,
@@ -44,7 +44,23 @@
         "growth",
         "startup"
       ],
-      "quality": 64
+      "quality": 65
+    },
+    {
+      "id": "hn-51003559",
+      "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+      "excerpt": "Six years ago I started building the SVG editor I always wanted to have, as a side project. It turned into a journey down the surprisingly deep rabbit hole of 2D vector graphics. The first version is finally done, at…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 29,
+      "comments": 8,
+      "url": "https://news.ycombinator.com/item?id=51003559",
+      "externalUrl": null,
+      "createdUtc": 1797929077,
+      "tags": [
+        "discussion"
+      ],
+      "quality": 42
     },
     {
       "id": "hn-50733032",
