@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:29:32.577Z",
+  "updatedAt": "2026-12-22T22:45:25.526Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 19,
+  "count": 17,
   "signals": [
     {
       "id": "hn-50975131",
@@ -19,7 +19,7 @@
       "excerpt": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 482,
+      "score": 483,
       "comments": 212,
       "url": "https://news.ycombinator.com/item?id=50975131",
       "externalUrl": null,
@@ -52,8 +52,8 @@
       "excerpt": "Six years ago I started building the SVG editor I always wanted to have, as a side project. It turned into a journey down the surprisingly deep rabbit hole of 2D vector graphics. The first version is finally done, at…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 29,
-      "comments": 8,
+      "score": 42,
+      "comments": 13,
       "url": "https://news.ycombinator.com/item?id=51003559",
       "externalUrl": null,
       "createdUtc": 1797929077,
@@ -108,22 +108,6 @@
       "createdUtc": 1797654808,
       "tags": [
         "saas"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50717485",
-      "title": "Ask HN: What side-projects have helped you land a job?",
-      "excerpt": "I'm interested in real experiences from the past, not hypothetical scenarios or opinions. When applying for a job or reaching out to a potential employer, was there a particular side-project in your portfolio that gave…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 11,
-      "comments": 2,
-      "url": "https://news.ycombinator.com/item?id=50717485",
-      "externalUrl": null,
-      "createdUtc": 1796144302,
-      "tags": [
-        "discussion"
       ],
       "quality": 42
     },
@@ -205,23 +189,6 @@
       "createdUtc": 1796600759,
       "tags": [
         "saas"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50721120",
-      "title": "Tell HN: CA starts sales tax on SaaS in 2027",
-      "excerpt": "I feel as this may be underdiscussed right now. CA starts charging sales tax (7.25%+) for SaaS starting in 2027. Every company's software expenses will automatically go up by this much starting next year. I imagine this…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 6,
-      "comments": 0,
-      "url": "https://news.ycombinator.com/item?id=50721120",
-      "externalUrl": null,
-      "createdUtc": 1796159779,
-      "tags": [
-        "saas",
-        "sales"
       ],
       "quality": 42
     },
