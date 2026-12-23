@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:45:25.526Z",
+  "updatedAt": "2026-12-23T04:52:39.239Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 17,
+  "count": 18,
   "signals": [
     {
       "id": "hn-50975131",
@@ -20,7 +20,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 483,
-      "comments": 212,
+      "comments": 213,
       "url": "https://news.ycombinator.com/item?id=50975131",
       "externalUrl": null,
       "createdUtc": 1797760206,
@@ -52,8 +52,8 @@
       "excerpt": "Six years ago I started building the SVG editor I always wanted to have, as a side project. It turned into a journey down the surprisingly deep rabbit hole of 2D vector graphics. The first version is finally done, at…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 42,
-      "comments": 13,
+      "score": 44,
+      "comments": 14,
       "url": "https://news.ycombinator.com/item?id=51003559",
       "externalUrl": null,
       "createdUtc": 1797929077,
@@ -141,6 +141,22 @@
       "tags": [
         "saas",
         "product"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51017780",
+      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+      "excerpt": "If you're interested in the lore: I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 7,
+      "comments": 2,
+      "url": "https://news.ycombinator.com/item?id=51017780",
+      "externalUrl": "https://github.com/zachgrayio/freehands",
+      "createdUtc": 1797994831,
+      "tags": [
+        "bootstrap"
       ],
       "quality": 42
     },
