@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:52:39.239Z",
+  "updatedAt": "2026-12-23T16:18:43.202Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -20,7 +20,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 483,
-      "comments": 213,
+      "comments": 215,
       "url": "https://news.ycombinator.com/item?id=50975131",
       "externalUrl": null,
       "createdUtc": 1797760206,
@@ -52,8 +52,8 @@
       "excerpt": "Six years ago I started building the SVG editor I always wanted to have, as a side project. It turned into a journey down the surprisingly deep rabbit hole of 2D vector graphics. The first version is finally done, at…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 44,
-      "comments": 14,
+      "score": 47,
+      "comments": 15,
       "url": "https://news.ycombinator.com/item?id=51003559",
       "externalUrl": null,
       "createdUtc": 1797929077,
@@ -112,6 +112,22 @@
       "quality": 42
     },
     {
+      "id": "hn-51017780",
+      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+      "excerpt": "If you're interested in the lore: I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 11,
+      "comments": 7,
+      "url": "https://news.ycombinator.com/item?id=51017780",
+      "externalUrl": "https://github.com/zachgrayio/freehands",
+      "createdUtc": 1797994831,
+      "tags": [
+        "bootstrap"
+      ],
+      "quality": 42
+    },
+    {
       "id": "hn-50957706",
       "title": "Ask HN: What's the best $20/month AI plan out there?",
       "excerpt": "For personal use, I barely hit the usage limits on ChatGPT Plus ($20/month) plan for general productivity work. This Christmas I'll have more time for side projects and I'm curious if folks have a perspective on the…",
@@ -145,28 +161,12 @@
       "quality": 42
     },
     {
-      "id": "hn-51017780",
-      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-      "excerpt": "If you're interested in the lore: I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 7,
-      "comments": 2,
-      "url": "https://news.ycombinator.com/item?id=51017780",
-      "externalUrl": "https://github.com/zachgrayio/freehands",
-      "createdUtc": 1797994831,
-      "tags": [
-        "bootstrap"
-      ],
-      "quality": 42
-    },
-    {
       "id": "hn-50936654",
       "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
       "excerpt": "Hello HN, I haven't been posting here for a few years, since the start-up I co-founded called Froala, the rich text editor, was acquired in 2018. Today I want to ask you to try and give feedback on a new project that I…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 7,
+      "score": 8,
       "comments": 1,
       "url": "https://news.ycombinator.com/item?id=50936654",
       "externalUrl": "https://www.dockazor.com/",
@@ -203,6 +203,22 @@
       "url": "https://news.ycombinator.com/item?id=50789145",
       "externalUrl": null,
       "createdUtc": 1796600759,
+      "tags": [
+        "saas"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51019822",
+      "title": "Show HN: SaaSHub – Software Alternatives and Reviews",
+      "excerpt": "Open-source (MIT), local-first desktop IDE to run, test and debug AI-generated code: 45 languages, API client, debugger, Database Studio, Kafka, Docker Lab and a local MCP server. No account, cloud or telemetry.",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 6,
+      "comments": 4,
+      "url": "https://news.ycombinator.com/item?id=51019822",
+      "externalUrl": "https://www.adomnia-dev.com/",
+      "createdUtc": 1798012283,
       "tags": [
         "saas"
       ],
@@ -269,22 +285,6 @@
       "createdUtc": 1797340089,
       "tags": [
         "saas"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50727862",
-      "title": "Show HN: Strata, a Proved Language for Agents",
-      "excerpt": "I've been working a lot with agents as they've become more and more capable over the last year or so and its clear agents have predictable failure modes: they write endless tests that they then update on each PR (thus…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 3,
-      "comments": 3,
-      "url": "https://news.ycombinator.com/item?id=50727862",
-      "externalUrl": "https://strata-lang.dev/",
-      "createdUtc": 1796211738,
-      "tags": [
-        "bootstrap"
       ],
       "quality": 42
     },
