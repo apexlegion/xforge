@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:18:43.202Z",
+  "updatedAt": "2026-12-23T22:35:51.085Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -53,29 +53,12 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 47,
-      "comments": 15,
+      "comments": 16,
       "url": "https://news.ycombinator.com/item?id=51003559",
       "externalUrl": null,
       "createdUtc": 1797929077,
       "tags": [
         "discussion"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50733032",
-      "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
-      "excerpt": "Hello HN! We’re Leo and Mandeep, founders of Pump Up (  ). Pump Up makes it easy to build fully agentic workflows, specifically for operators in early stage companies. We have been running start-ups for fourteen years,…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 20,
-      "comments": 19,
-      "url": "https://news.ycombinator.com/item?id=50733032",
-      "externalUrl": "https://pumpup.com/",
-      "createdUtc": 1796235160,
-      "tags": [
-        "growth",
-        "startup"
       ],
       "quality": 42
     },
@@ -118,12 +101,28 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 11,
-      "comments": 7,
+      "comments": 9,
       "url": "https://news.ycombinator.com/item?id=51017780",
       "externalUrl": "https://github.com/zachgrayio/freehands",
       "createdUtc": 1797994831,
       "tags": [
         "bootstrap"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51028412",
+      "title": "Tell HN: You can't use Claude to improve your SaaS security",
+      "excerpt": "My coding session was just running for an hour and suddenly stopped by saying \"Opus 5.6's safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 12,
+      "comments": 1,
+      "url": "https://news.ycombinator.com/item?id=51028412",
+      "externalUrl": null,
+      "createdUtc": 1798057433,
+      "tags": [
+        "saas"
       ],
       "quality": 42
     },
