@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:09:03.445Z",
+  "updatedAt": "2026-12-24T22:30:37.444Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 19,
+  "count": 18,
   "signals": [
     {
       "id": "hn-50975131",
@@ -19,8 +19,8 @@
       "excerpt": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 483,
-      "comments": 215,
+      "score": 484,
+      "comments": 216,
       "url": "https://news.ycombinator.com/item?id=50975131",
       "externalUrl": null,
       "createdUtc": 1797760206,
@@ -52,7 +52,7 @@
       "excerpt": "My coding session was just running for an hour and suddenly stopped by saying \"Opus 5.6's safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 57,
+      "score": 58,
       "comments": 12,
       "url": "https://news.ycombinator.com/item?id=51028412",
       "externalUrl": null,
@@ -111,18 +111,18 @@
       "quality": 42
     },
     {
-      "id": "hn-51017780",
-      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-      "excerpt": "If you're interested in the lore: I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed…",
+      "id": "hn-51031084",
+      "title": "Ask HN: How did you promote your (side-)projects in 2026?",
+      "excerpt": "With a budget or some social media presence I guess it's relatively straightforward, but how about organically and starting from zero? This is actually two questions: In the past being patient and relying on organic…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 11,
-      "comments": 11,
-      "url": "https://news.ycombinator.com/item?id=51017780",
-      "externalUrl": "https://github.com/zachgrayio/freehands",
-      "createdUtc": 1797994831,
+      "score": 10,
+      "comments": 8,
+      "url": "https://news.ycombinator.com/item?id=51031084",
+      "externalUrl": null,
+      "createdUtc": 1798071409,
       "tags": [
-        "bootstrap"
+        "discussion"
       ],
       "quality": 42
     },
@@ -156,22 +156,6 @@
       "tags": [
         "saas",
         "product"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-51031084",
-      "title": "Ask HN: How did you promote your (side-)projects in 2026?",
-      "excerpt": "With a budget or some social media presence I guess it's relatively straightforward, but how about organically and starting from zero? This is actually two questions: In the past being patient and relying on organic…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 8,
-      "comments": 6,
-      "url": "https://news.ycombinator.com/item?id=51031084",
-      "externalUrl": null,
-      "createdUtc": 1798071409,
-      "tags": [
-        "discussion"
       ],
       "quality": 42
     },
