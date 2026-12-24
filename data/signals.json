@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:57:40.161Z",
+  "updatedAt": "2026-12-24T16:09:03.445Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -47,6 +47,22 @@
       "quality": 65
     },
     {
+      "id": "hn-51028412",
+      "title": "Tell HN: You can't use Claude to improve your SaaS security",
+      "excerpt": "My coding session was just running for an hour and suddenly stopped by saying \"Opus 5.6's safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 57,
+      "comments": 12,
+      "url": "https://news.ycombinator.com/item?id=51028412",
+      "externalUrl": null,
+      "createdUtc": 1798057433,
+      "tags": [
+        "saas"
+      ],
+      "quality": 42
+    },
+    {
       "id": "hn-51003559",
       "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
       "excerpt": "Six years ago I started building the SVG editor I always wanted to have, as a side project. It turned into a journey down the surprisingly deep rabbit hole of 2D vector graphics. The first version is finally done, at…",
@@ -59,22 +75,6 @@
       "createdUtc": 1797929077,
       "tags": [
         "discussion"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-51028412",
-      "title": "Tell HN: You can't use Claude to improve your SaaS security",
-      "excerpt": "My coding session was just running for an hour and suddenly stopped by saying \"Opus 5.6's safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 41,
-      "comments": 8,
-      "url": "https://news.ycombinator.com/item?id=51028412",
-      "externalUrl": null,
-      "createdUtc": 1798057433,
-      "tags": [
-        "saas"
       ],
       "quality": 42
     },
@@ -160,6 +160,22 @@
       "quality": 42
     },
     {
+      "id": "hn-51031084",
+      "title": "Ask HN: How did you promote your (side-)projects in 2026?",
+      "excerpt": "With a budget or some social media presence I guess it's relatively straightforward, but how about organically and starting from zero? This is actually two questions: In the past being patient and relying on organic…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 8,
+      "comments": 6,
+      "url": "https://news.ycombinator.com/item?id=51031084",
+      "externalUrl": null,
+      "createdUtc": 1798071409,
+      "tags": [
+        "discussion"
+      ],
+      "quality": 42
+    },
+    {
       "id": "hn-50936654",
       "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
       "excerpt": "Hello HN, I haven't been posting here for a few years, since the start-up I co-founded called Froala, the rich text editor, was acquired in 2018. Today I want to ask you to try and give feedback on a new project that I…",
@@ -220,22 +236,6 @@
       "createdUtc": 1798012283,
       "tags": [
         "saas"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-51031084",
-      "title": "Ask HN: How did you promote your (side-)projects in 2026?",
-      "excerpt": "With a budget or some social media presence I guess it's relatively straightforward, but how about organically and starting from zero? This is actually two questions: In the past being patient and relying on organic…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 6,
-      "comments": 4,
-      "url": "https://news.ycombinator.com/item?id=51031084",
-      "externalUrl": null,
-      "createdUtc": 1798071409,
-      "tags": [
-        "discussion"
       ],
       "quality": 42
     },
