@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:35:51.085Z",
+  "updatedAt": "2026-12-24T04:57:40.161Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 18,
+  "count": 19,
   "signals": [
     {
       "id": "hn-50975131",
@@ -35,7 +35,7 @@
       "excerpt": "With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the demand for the software and start resolve longstanding issues with average quality of software around us, do you notice any…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 72,
+      "score": 73,
       "comments": 116,
       "url": "https://news.ycombinator.com/item?id=50934336",
       "externalUrl": null,
@@ -59,6 +59,22 @@
       "createdUtc": 1797929077,
       "tags": [
         "discussion"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51028412",
+      "title": "Tell HN: You can't use Claude to improve your SaaS security",
+      "excerpt": "My coding session was just running for an hour and suddenly stopped by saying \"Opus 5.6's safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 41,
+      "comments": 8,
+      "url": "https://news.ycombinator.com/item?id=51028412",
+      "externalUrl": null,
+      "createdUtc": 1798057433,
+      "tags": [
+        "saas"
       ],
       "quality": 42
     },
@@ -101,28 +117,12 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 11,
-      "comments": 9,
+      "comments": 11,
       "url": "https://news.ycombinator.com/item?id=51017780",
       "externalUrl": "https://github.com/zachgrayio/freehands",
       "createdUtc": 1797994831,
       "tags": [
         "bootstrap"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-51028412",
-      "title": "Tell HN: You can't use Claude to improve your SaaS security",
-      "excerpt": "My coding session was just running for an hour and suddenly stopped by saying \"Opus 5.6's safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 12,
-      "comments": 1,
-      "url": "https://news.ycombinator.com/item?id=51028412",
-      "externalUrl": null,
-      "createdUtc": 1798057433,
-      "tags": [
-        "saas"
       ],
       "quality": 42
     },
@@ -220,6 +220,22 @@
       "createdUtc": 1798012283,
       "tags": [
         "saas"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51031084",
+      "title": "Ask HN: How did you promote your (side-)projects in 2026?",
+      "excerpt": "With a budget or some social media presence I guess it's relatively straightforward, but how about organically and starting from zero? This is actually two questions: In the past being patient and relying on organic…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 6,
+      "comments": 4,
+      "url": "https://news.ycombinator.com/item?id=51031084",
+      "externalUrl": null,
+      "createdUtc": 1798071409,
+      "tags": [
+        "discussion"
       ],
       "quality": 42
     },
