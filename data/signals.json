@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:44:52.247Z",
+  "updatedAt": "2026-12-25T16:14:42.568Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 19,
+  "count": 20,
   "signals": [
     {
       "id": "hn-50975131",
@@ -36,7 +36,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 73,
-      "comments": 116,
+      "comments": 117,
       "url": "https://news.ycombinator.com/item?id=50934336",
       "externalUrl": null,
       "createdUtc": 1797507863,
@@ -52,8 +52,8 @@
       "excerpt": "My coding session was just running for an hour and suddenly stopped by saying \"Opus 5.6's safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 60,
-      "comments": 12,
+      "score": 62,
+      "comments": 13,
       "url": "https://news.ycombinator.com/item?id=51028412",
       "externalUrl": null,
       "createdUtc": 1798057433,
@@ -116,7 +116,7 @@
       "excerpt": "If you're interested in the lore: I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 11,
+      "score": 12,
       "comments": 11,
       "url": "https://news.ycombinator.com/item?id=51017780",
       "externalUrl": "https://github.com/zachgrayio/freehands",
@@ -133,7 +133,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 11,
-      "comments": 9,
+      "comments": 10,
       "url": "https://news.ycombinator.com/item?id=51031084",
       "externalUrl": null,
       "createdUtc": 1798071409,
@@ -181,11 +181,27 @@
       "excerpt": "Hello HN, I haven't been posting here for a few years, since the start-up I co-founded called Froala, the rich text editor, was acquired in 2018. Today I want to ask you to try and give feedback on a new project that I…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 8,
+      "score": 9,
       "comments": 1,
       "url": "https://news.ycombinator.com/item?id=50936654",
       "externalUrl": "https://www.dockazor.com/",
       "createdUtc": 1797519313,
+      "tags": [
+        "discussion"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51050450",
+      "title": "Show HN: Pinterest for Sideprojects",
+      "excerpt": "I wanted to have a place where I can see all the amazing things people are building over Christmas so here it is. I would love to see what u guys are working on and get any feedback about it. eventually I would like to…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 7,
+      "comments": 1,
+      "url": "https://news.ycombinator.com/item?id=51050450",
+      "externalUrl": "https://hacklab.so/",
+      "createdUtc": 1798212438,
       "tags": [
         "discussion"
       ],
