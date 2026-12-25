@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:30:37.444Z",
+  "updatedAt": "2026-12-25T04:44:52.247Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 18,
+  "count": 19,
   "signals": [
     {
       "id": "hn-50975131",
@@ -52,7 +52,7 @@
       "excerpt": "My coding session was just running for an hour and suddenly stopped by saying \"Opus 5.6's safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 58,
+      "score": 60,
       "comments": 12,
       "url": "https://news.ycombinator.com/item?id=51028412",
       "externalUrl": null,
@@ -111,13 +111,29 @@
       "quality": 42
     },
     {
+      "id": "hn-51017780",
+      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+      "excerpt": "If you're interested in the lore: I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 11,
+      "comments": 11,
+      "url": "https://news.ycombinator.com/item?id=51017780",
+      "externalUrl": "https://github.com/zachgrayio/freehands",
+      "createdUtc": 1797994831,
+      "tags": [
+        "bootstrap"
+      ],
+      "quality": 42
+    },
+    {
       "id": "hn-51031084",
       "title": "Ask HN: How did you promote your (side-)projects in 2026?",
       "excerpt": "With a budget or some social media presence I guess it's relatively straightforward, but how about organically and starting from zero? This is actually two questions: In the past being patient and relying on organic…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 10,
-      "comments": 8,
+      "score": 11,
+      "comments": 9,
       "url": "https://news.ycombinator.com/item?id=51031084",
       "externalUrl": null,
       "createdUtc": 1798071409,
