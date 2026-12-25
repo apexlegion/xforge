@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:14:42.568Z",
+  "updatedAt": "2026-12-25T22:29:38.104Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -19,7 +19,7 @@
       "excerpt": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 484,
+      "score": 485,
       "comments": 216,
       "url": "https://news.ycombinator.com/item?id=50975131",
       "externalUrl": null,
@@ -79,20 +79,20 @@
       "quality": 42
     },
     {
-      "id": "hn-50765512",
-      "title": "Ask HN: Is building a SaaS business still worth it?",
-      "excerpt": "I am specifically talking about small - medium scale SaaS type online services… it’s so easy to build fully functional web apps with AI, like with a couple prompts to Gemini Neon it was able to build a very damn good…",
+      "id": "hn-51050450",
+      "title": "Show HN: Pinterest for Sideprojects",
+      "excerpt": "I wanted to have a place where I can see all the amazing things people are building over Christmas so here it is. I would love to see what u guys are working on and get any feedback about it. eventually I would like to…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 12,
-      "comments": 26,
-      "url": "https://news.ycombinator.com/item?id=50765512",
-      "externalUrl": null,
-      "createdUtc": 1796411983,
+      "score": 16,
+      "comments": 1,
+      "url": "https://news.ycombinator.com/item?id=51050450",
+      "externalUrl": "https://hacklab.so/",
+      "createdUtc": 1798212438,
       "tags": [
-        "saas"
+        "discussion"
       ],
-      "quality": 43
+      "quality": 42
     },
     {
       "id": "hn-50961445",
@@ -133,7 +133,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 11,
-      "comments": 10,
+      "comments": 12,
       "url": "https://news.ycombinator.com/item?id=51031084",
       "externalUrl": null,
       "createdUtc": 1798071409,
@@ -186,22 +186,6 @@
       "url": "https://news.ycombinator.com/item?id=50936654",
       "externalUrl": "https://www.dockazor.com/",
       "createdUtc": 1797519313,
-      "tags": [
-        "discussion"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-51050450",
-      "title": "Show HN: Pinterest for Sideprojects",
-      "excerpt": "I wanted to have a place where I can see all the amazing things people are building over Christmas so here it is. I would love to see what u guys are working on and get any feedback about it. eventually I would like to…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 7,
-      "comments": 1,
-      "url": "https://news.ycombinator.com/item?id=51050450",
-      "externalUrl": "https://hacklab.so/",
-      "createdUtc": 1798212438,
       "tags": [
         "discussion"
       ],
@@ -316,6 +300,23 @@
       "createdUtc": 1797340089,
       "tags": [
         "saas"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51050954",
+      "title": "Overcoming the Solo Founder Problem: Lonely Coding-What do you do while waiting?",
+      "excerpt": "Overcoming the Solo Founder Problem: Lonely Coding-What do you do while waiting?",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 5,
+      "comments": 0,
+      "url": "https://news.ycombinator.com/item?id=51050954",
+      "externalUrl": "https://www.indiehackers.com/post/overcoming-the-solo-founder-problem-lonely-coding-7R7cWpAKXqa0EKTi7QXj",
+      "createdUtc": 1798215541,
+      "tags": [
+        "indie",
+        "founder"
       ],
       "quality": 42
     },
