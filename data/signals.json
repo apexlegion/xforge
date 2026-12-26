@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:41:49.283Z",
+  "updatedAt": "2026-12-26T15:31:40.914Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -28,23 +28,6 @@
         "discussion"
       ],
       "quality": 99
-    },
-    {
-      "id": "hn-50934336",
-      "title": "Ask HN: Do you notice any change in the quality of software around you?",
-      "excerpt": "With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the demand for the software and start resolve longstanding issues with average quality of software around us, do you notice any…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 73,
-      "comments": 117,
-      "url": "https://news.ycombinator.com/item?id=50934336",
-      "externalUrl": null,
-      "createdUtc": 1797507863,
-      "tags": [
-        "growth",
-        "startup"
-      ],
-      "quality": 65
     },
     {
       "id": "hn-51028412",
@@ -84,8 +67,8 @@
       "excerpt": "If you're interested in the lore: I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 15,
-      "comments": 11,
+      "score": 18,
+      "comments": 12,
       "url": "https://news.ycombinator.com/item?id=51017780",
       "externalUrl": "https://github.com/zachgrayio/freehands",
       "createdUtc": 1797994831,
@@ -132,11 +115,27 @@
       "excerpt": "With a budget or some social media presence I guess it's relatively straightforward, but how about organically and starting from zero? This is actually two questions: In the past being patient and relying on organic…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 11,
-      "comments": 12,
+      "score": 12,
+      "comments": 13,
       "url": "https://news.ycombinator.com/item?id=51031084",
       "externalUrl": null,
       "createdUtc": 1798071409,
+      "tags": [
+        "discussion"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-50936654",
+      "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
+      "excerpt": "Hello HN, I haven't been posting here for a few years, since the start-up I co-founded called Froala, the rich text editor, was acquired in 2018. Today I want to ask you to try and give feedback on a new project that I…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 11,
+      "comments": 1,
+      "url": "https://news.ycombinator.com/item?id=50936654",
+      "externalUrl": "https://www.dockazor.com/",
+      "createdUtc": 1797519313,
       "tags": [
         "discussion"
       ],
@@ -172,22 +171,6 @@
       "tags": [
         "saas",
         "product"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50936654",
-      "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
-      "excerpt": "Hello HN, I haven't been posting here for a few years, since the start-up I co-founded called Froala, the rich text editor, was acquired in 2018. Today I want to ask you to try and give feedback on a new project that I…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 9,
-      "comments": 1,
-      "url": "https://news.ycombinator.com/item?id=50936654",
-      "externalUrl": "https://www.dockazor.com/",
-      "createdUtc": 1797519313,
-      "tags": [
-        "discussion"
       ],
       "quality": 42
     },
@@ -236,6 +219,22 @@
       "createdUtc": 1798012283,
       "tags": [
         "saas"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51057430",
+      "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
+      "excerpt": "Hello, I want to share a project I've been working on called Scuro, it's a lightweight security-focused microVM engine for Linux and Scuro Desktop, an optional desktop client for Linux and Windows (WSL2). Today I'm…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 6,
+      "comments": 2,
+      "url": "https://news.ycombinator.com/item?id=51057430",
+      "externalUrl": "https://github.com/frizzoot/Scuro",
+      "createdUtc": 1798259529,
+      "tags": [
+        "discussion"
       ],
       "quality": 42
     },
