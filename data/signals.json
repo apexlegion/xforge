@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:29:38.104Z",
+  "updatedAt": "2026-12-26T04:41:49.283Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -52,7 +52,7 @@
       "excerpt": "My coding session was just running for an hour and suddenly stopped by saying \"Opus 5.6's safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 62,
+      "score": 63,
       "comments": 13,
       "url": "https://news.ycombinator.com/item?id=51028412",
       "externalUrl": null,
@@ -79,13 +79,29 @@
       "quality": 42
     },
     {
+      "id": "hn-51017780",
+      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+      "excerpt": "If you're interested in the lore: I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 15,
+      "comments": 11,
+      "url": "https://news.ycombinator.com/item?id=51017780",
+      "externalUrl": "https://github.com/zachgrayio/freehands",
+      "createdUtc": 1797994831,
+      "tags": [
+        "bootstrap"
+      ],
+      "quality": 42
+    },
+    {
       "id": "hn-51050450",
       "title": "Show HN: Pinterest for Sideprojects",
       "excerpt": "I wanted to have a place where I can see all the amazing things people are building over Christmas so here it is. I would love to see what u guys are working on and get any feedback about it. eventually I would like to…",
       "source": "hackernews",
       "subreddit": "HN",
       "score": 16,
-      "comments": 1,
+      "comments": 4,
       "url": "https://news.ycombinator.com/item?id=51050450",
       "externalUrl": "https://hacklab.so/",
       "createdUtc": 1798212438,
@@ -107,22 +123,6 @@
       "createdUtc": 1797654808,
       "tags": [
         "saas"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-51017780",
-      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-      "excerpt": "If you're interested in the lore: I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 12,
-      "comments": 11,
-      "url": "https://news.ycombinator.com/item?id=51017780",
-      "externalUrl": "https://github.com/zachgrayio/freehands",
-      "createdUtc": 1797994831,
-      "tags": [
-        "bootstrap"
       ],
       "quality": 42
     },
