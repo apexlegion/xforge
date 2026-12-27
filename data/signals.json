@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:52:12.508Z",
+  "updatedAt": "2026-12-27T21:53:56.395Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 22,
+  "count": 21,
   "signals": [
     {
       "id": "hn-50975131",
@@ -19,8 +19,8 @@
       "excerpt": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 486,
-      "comments": 216,
+      "score": 487,
+      "comments": 217,
       "url": "https://news.ycombinator.com/item?id=50975131",
       "externalUrl": null,
       "createdUtc": 1797760206,
@@ -284,22 +284,6 @@
       "createdUtc": 1797813780,
       "tags": [
         "saas"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50785846",
-      "title": "Show HN: Every train in Austria and Switzerland in 3D, running on its timetable",
-      "excerpt": "Hey Everyone, my names Mike. This is my side project I've been working on. It's a 3d world of Austria and Switzerland that works in the Browser with every train running in 3d to watch and follow. Realtime, or choose day…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 5,
-      "comments": 2,
-      "url": "https://news.ycombinator.com/item?id=50785846",
-      "externalUrl": "https://world.cyntro.at/",
-      "createdUtc": 1796579543,
-      "tags": [
-        "discussion"
       ],
       "quality": 42
     },
