@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:28:05.698Z",
+  "updatedAt": "2026-12-27T15:52:12.508Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 21,
+  "count": 22,
   "signals": [
     {
       "id": "hn-50975131",
@@ -53,7 +53,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 63,
-      "comments": 13,
+      "comments": 14,
       "url": "https://news.ycombinator.com/item?id=51028412",
       "externalUrl": null,
       "createdUtc": 1798057433,
@@ -133,7 +133,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 12,
-      "comments": 15,
+      "comments": 16,
       "url": "https://news.ycombinator.com/item?id=51031084",
       "externalUrl": null,
       "createdUtc": 1798071409,
@@ -148,7 +148,7 @@
       "excerpt": "Hello HN, I haven't been posting here for a few years, since the start-up I co-founded called Froala, the rich text editor, was acquired in 2018. Today I want to ask you to try and give feedback on a new project that I…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 11,
+      "score": 13,
       "comments": 1,
       "url": "https://news.ycombinator.com/item?id=50936654",
       "externalUrl": "https://www.dockazor.com/",
@@ -252,6 +252,22 @@
       "createdUtc": 1798012283,
       "tags": [
         "saas"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51008389",
+      "title": "Show HN: CodeExplorer – Local Rust architecture graph",
+      "excerpt": "Hi all, I think my project has finally reached the stage where I'm not embarrassed to talk about it. Why CodeExplorer? I work with large codebases on a regular basis. 100-150 repositories and 5-10M LOC easily. I wanted…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 6,
+      "comments": 0,
+      "url": "https://news.ycombinator.com/item?id=51008389",
+      "externalUrl": "https://github.com/vmikhailov/code-explorer",
+      "createdUtc": 1797954270,
+      "tags": [
+        "discussion"
       ],
       "quality": 42
     },
