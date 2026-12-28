@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:53:56.395Z",
+  "updatedAt": "2026-12-28T04:53:39.931Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -19,7 +19,7 @@
       "excerpt": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 487,
+      "score": 488,
       "comments": 217,
       "url": "https://news.ycombinator.com/item?id=50975131",
       "externalUrl": null,
@@ -101,7 +101,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 16,
-      "comments": 4,
+      "comments": 5,
       "url": "https://news.ycombinator.com/item?id=51050450",
       "externalUrl": "https://hacklab.so/",
       "createdUtc": 1798212438,
@@ -117,7 +117,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 14,
-      "comments": 3,
+      "comments": 4,
       "url": "https://news.ycombinator.com/item?id=50961445",
       "externalUrl": "https://twitter.com/Altimor/status/2133986817586438280",
       "createdUtc": 1797654808,
@@ -181,7 +181,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 10,
-      "comments": 2,
+      "comments": 3,
       "url": "https://news.ycombinator.com/item?id=51057430",
       "externalUrl": "https://github.com/frizzoot/Scuro",
       "createdUtc": 1798259529,
@@ -220,22 +220,6 @@
       "createdUtc": 1797261847,
       "tags": [
         "discussion"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50789145",
-      "title": "If SaaS is dead, what's next?",
-      "excerpt": "Hey. I’ve been reading a lot online that SaaS is dead. In short, code is cheaper than ever, so anyone can now build a full fledged webapp/mobile app, and monetize it as a SaaS. If this is saturated, and cheap, what’s…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 5,
-      "comments": 19,
-      "url": "https://news.ycombinator.com/item?id=50789145",
-      "externalUrl": null,
-      "createdUtc": 1796600759,
-      "tags": [
-        "saas"
       ],
       "quality": 42
     },
@@ -333,6 +317,22 @@
       "tags": [
         "indie",
         "founder"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51068497",
+      "title": "Show HN: StartScreen – share your vibe coded games",
+      "excerpt": "My friends and I are having a blast building games on the side with the incredible new models (6.3 Astra, Neon, Opus 5.6) However, none of us are playing each other's games because publishing a game is still too much of…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 5,
+      "comments": 0,
+      "url": "https://news.ycombinator.com/item?id=51068497",
+      "externalUrl": "https://startscreen.gg/",
+      "createdUtc": 1798330068,
+      "tags": [
+        "discussion"
       ],
       "quality": 42
     },
