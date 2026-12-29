@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:46:19.238Z",
+  "updatedAt": "2026-12-29T05:59:39.718Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 21,
+  "count": 22,
   "signals": [
     {
       "id": "hn-50975131",
@@ -117,7 +117,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 14,
-      "comments": 4,
+      "comments": 6,
       "url": "https://news.ycombinator.com/item?id=50961445",
       "externalUrl": "https://twitter.com/Altimor/status/2133986817586438280",
       "createdUtc": 1797654808,
@@ -262,7 +262,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 6,
-      "comments": 2,
+      "comments": 3,
       "url": "https://news.ycombinator.com/item?id=51089024",
       "externalUrl": null,
       "createdUtc": 1798471515,
@@ -300,6 +300,23 @@
       "createdUtc": 1797464912,
       "tags": [
         "discussion"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51075217",
+      "title": "Show HN: How are materials made with atomic precision? A 3D MBE explorer",
+      "excerpt": "Happy Holidays HN! I made a 3D explorer for a technique called molecular beam epitaxy (MBE) which is used to create atomically precise materials. These are the building blocks of complex devices like chips, lasers,…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 5,
+      "comments": 0,
+      "url": "https://news.ycombinator.com/item?id=51075217",
+      "externalUrl": "https://playground.thrice.me/mbe/",
+      "createdUtc": 1798387518,
+      "tags": [
+        "growth",
+        "startup"
       ],
       "quality": 42
     },
