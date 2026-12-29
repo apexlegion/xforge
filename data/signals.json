@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:57:38.395Z",
+  "updatedAt": "2026-12-29T23:07:11.491Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 21,
+  "count": 22,
   "signals": [
     {
       "id": "hn-50975131",
@@ -117,7 +117,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 14,
-      "comments": 6,
+      "comments": 7,
       "url": "https://news.ycombinator.com/item?id=50961445",
       "externalUrl": "https://twitter.com/Altimor/status/2133986817586438280",
       "createdUtc": 1797654808,
@@ -298,6 +298,23 @@
       "url": "https://news.ycombinator.com/item?id=51075217",
       "externalUrl": "https://playground.thrice.me/mbe/",
       "createdUtc": 1798387518,
+      "tags": [
+        "growth",
+        "startup"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51105807",
+      "title": "Show HN: Gamingcouch.com a year later, party games with phones as controllers",
+      "excerpt": "Hi HN! Last December I posted GamingCouch.com here (  ) and the feedback from you shaped a lot of what we did this year. Before the HN post we had just a tiny amount of players, mostly friends and family, so it was the…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 5,
+      "comments": 0,
+      "url": "https://news.ycombinator.com/item?id=51105807",
+      "externalUrl": "https://play.gamingcouch.com/",
+      "createdUtc": 1798560985,
       "tags": [
         "growth",
         "startup"
