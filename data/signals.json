@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T05:02:09.948Z",
+  "updatedAt": "2026-12-30T16:49:34.874Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 23,
+  "count": 21,
   "signals": [
     {
       "id": "hn-50975131",
@@ -79,18 +79,18 @@
       "quality": 42
     },
     {
-      "id": "hn-51017780",
-      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-      "excerpt": "If you're interested in the lore: I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed…",
+      "id": "hn-50936654",
+      "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
+      "excerpt": "Hello HN, I haven't been posting here for a few years, since the start-up I co-founded called Froala, the rich text editor, was acquired in 2018. Today I want to ask you to try and give feedback on a new project that I…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 20,
-      "comments": 13,
-      "url": "https://news.ycombinator.com/item?id=51017780",
-      "externalUrl": "https://github.com/zachgrayio/freehands",
-      "createdUtc": 1797994831,
+      "score": 18,
+      "comments": 1,
+      "url": "https://news.ycombinator.com/item?id=50936654",
+      "externalUrl": "https://www.dockazor.com/",
+      "createdUtc": 1797519313,
       "tags": [
-        "bootstrap"
+        "discussion"
       ],
       "quality": 42
     },
@@ -105,22 +105,6 @@
       "url": "https://news.ycombinator.com/item?id=51050450",
       "externalUrl": "https://hacklab.so/",
       "createdUtc": 1798212438,
-      "tags": [
-        "discussion"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50936654",
-      "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
-      "excerpt": "Hello HN, I haven't been posting here for a few years, since the start-up I co-founded called Froala, the rich text editor, was acquired in 2018. Today I want to ask you to try and give feedback on a new project that I…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 16,
-      "comments": 1,
-      "url": "https://news.ycombinator.com/item?id=50936654",
-      "externalUrl": "https://www.dockazor.com/",
-      "createdUtc": 1797519313,
       "tags": [
         "discussion"
       ],
@@ -213,7 +197,7 @@
       "excerpt": "Hi all, I think my project has finally reached the stage where I'm not embarrassed to talk about it. Why CodeExplorer? I work with large codebases on a regular basis. 100-150 repositories and 5-10M LOC easily. I wanted…",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 8,
+      "score": 9,
       "comments": 0,
       "url": "https://news.ycombinator.com/item?id=51008389",
       "externalUrl": "https://github.com/vmikhailov/code-explorer",
@@ -321,23 +305,6 @@
       "quality": 42
     },
     {
-      "id": "hn-51105807",
-      "title": "Show HN: Gamingcouch.com a year later, party games with phones as controllers",
-      "excerpt": "Hi HN! Last December I posted GamingCouch.com here (  ) and the feedback from you shaped a lot of what we did this year. Before the HN post we had just a tiny amount of players, mostly friends and family, so it was the…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 5,
-      "comments": 0,
-      "url": "https://news.ycombinator.com/item?id=51105807",
-      "externalUrl": "https://play.gamingcouch.com/",
-      "createdUtc": 1798560985,
-      "tags": [
-        "growth",
-        "startup"
-      ],
-      "quality": 42
-    },
-    {
       "id": "hn-50904368",
       "title": "Stripe data: median SaaS revenue has shrunk every month since October",
       "excerpt": "Stripe data: median SaaS revenue has shrunk every month since October",
@@ -371,19 +338,18 @@
       "quality": 42
     },
     {
-      "id": "hn-50820637",
-      "title": "Ask HN: Are creator economy startups dead?",
-      "excerpt": "Creator economy startups (specifically startups helping creators “monetize” their content online, e.g Patreon, Beehiiv, Fourthwall, etc.) have stopped growing/getting funding. Patreon co-founder got poached by OpenAI,…",
+      "id": "hn-51101657",
+      "title": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
+      "excerpt": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
       "source": "hackernews",
       "subreddit": "HN",
-      "score": 2,
-      "comments": 4,
-      "url": "https://news.ycombinator.com/item?id=50820637",
-      "externalUrl": null,
-      "createdUtc": 1796810257,
+      "score": 5,
+      "comments": 0,
+      "url": "https://news.ycombinator.com/item?id=51101657",
+      "externalUrl": "https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/",
+      "createdUtc": 1798540199,
       "tags": [
-        "growth",
-        "startup"
+        "bootstrap"
       ],
       "quality": 42
     }
