@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:49:34.874Z",
+  "updatedAt": "2026-12-30T23:17:13.401Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -111,6 +111,22 @@
       "quality": 42
     },
     {
+      "id": "hn-51031084",
+      "title": "Ask HN: How did you promote your (side-)projects in 2026?",
+      "excerpt": "With a budget or some social media presence I guess it's relatively straightforward, but how about organically and starting from zero? This is actually two questions: In the past being patient and relying on organic…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 13,
+      "comments": 17,
+      "url": "https://news.ycombinator.com/item?id=51031084",
+      "externalUrl": null,
+      "createdUtc": 1798071409,
+      "tags": [
+        "discussion"
+      ],
+      "quality": 42
+    },
+    {
       "id": "hn-50961445",
       "title": "The saaspocalypse continues. Had an agent migrate us off Datadog towards SigNoz",
       "excerpt": "The saaspocalypse continues. Had an agent migrate us off Datadog towards SigNoz",
@@ -123,22 +139,6 @@
       "createdUtc": 1797654808,
       "tags": [
         "saas"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-51031084",
-      "title": "Ask HN: How did you promote your (side-)projects in 2026?",
-      "excerpt": "With a budget or some social media presence I guess it's relatively straightforward, but how about organically and starting from zero? This is actually two questions: In the past being patient and relying on organic…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 12,
-      "comments": 16,
-      "url": "https://news.ycombinator.com/item?id=51031084",
-      "externalUrl": null,
-      "createdUtc": 1798071409,
-      "tags": [
-        "discussion"
       ],
       "quality": 42
     },
