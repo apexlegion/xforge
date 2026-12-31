@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:58:48.906Z",
+  "updatedAt": "2026-12-31T23:10:52.499Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 22,
+  "count": 23,
   "signals": [
     {
       "id": "hn-50975131",
@@ -240,6 +240,22 @@
       "quality": 42
     },
     {
+      "id": "hn-51130642",
+      "title": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
+      "excerpt": "Hi HN, I've released version 0.4.0 of my 3D modeler which I discussed last time in  . There are two main desktop platforms supported - macOS and Windows, with tentative support for Ubuntu Linux (Ubuntu 26.04 LTS for…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 8,
+      "comments": 3,
+      "url": "https://news.ycombinator.com/item?id=51130642",
+      "externalUrl": "https://www.adashape.com/",
+      "createdUtc": 1798710917,
+      "tags": [
+        "discussion"
+      ],
+      "quality": 42
+    },
+    {
       "id": "hn-50891276",
       "title": "Show HN: Penultimate, a FOSS note-taking app",
       "excerpt": "Hi HN, for the past few months I've been working on a note-taking app and wanted to show the progress I've made up until now! Upfront: yes, I let Claude build it, but I've directed quite heavily the overall app design.…",
@@ -288,18 +304,19 @@
       "quality": 42
     },
     {
-      "id": "hn-51130642",
-      "title": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
-      "excerpt": "Hi HN, I've released version 0.4.0 of my 3D modeler which I discussed last time in  . There are two main desktop platforms supported - macOS and Windows, with tentative support for Ubuntu Linux (Ubuntu 26.04 LTS for…",
+      "id": "hn-51105807",
+      "title": "Show HN: Gamingcouch.com a year later, party games with phones as controllers",
+      "excerpt": "Hi HN! Last December I posted GamingCouch.com here (  ) and the feedback from you shaped a lot of what we did this year. Before the HN post we had just a tiny amount of players, mostly friends and family, so it was the…",
       "source": "hackernews",
       "subreddit": "HN",
       "score": 6,
-      "comments": 1,
-      "url": "https://news.ycombinator.com/item?id=51130642",
-      "externalUrl": "https://www.adashape.com/",
-      "createdUtc": 1798710917,
+      "comments": 0,
+      "url": "https://news.ycombinator.com/item?id=51105807",
+      "externalUrl": "https://play.gamingcouch.com/",
+      "createdUtc": 1798560985,
       "tags": [
-        "discussion"
+        "growth",
+        "startup"
       ],
       "quality": 42
     },
