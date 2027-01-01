@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:29:59.473Z",
+  "updatedAt": "2027-01-01T17:06:50.790Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 23,
+  "count": 20,
   "signals": [
     {
       "id": "hn-50975131",
@@ -28,23 +28,6 @@
         "discussion"
       ],
       "quality": 99
-    },
-    {
-      "id": "hn-50934336",
-      "title": "Ask HN: Do you notice any change in the quality of software around you?",
-      "excerpt": "With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the demand for the software and start resolve longstanding issues with average quality of software around us, do you notice any…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 73,
-      "comments": 117,
-      "url": "https://news.ycombinator.com/item?id=50934336",
-      "externalUrl": null,
-      "createdUtc": 1797507863,
-      "tags": [
-        "growth",
-        "startup"
-      ],
-      "quality": 65
     },
     {
       "id": "hn-51028412",
@@ -73,6 +56,22 @@
       "url": "https://news.ycombinator.com/item?id=51003559",
       "externalUrl": null,
       "createdUtc": 1797929077,
+      "tags": [
+        "discussion"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51145721",
+      "title": "Show HN: I built a local-first typesetting studio, Manicule",
+      "excerpt": "Hello HN, FREE & OPEN-SOURCE DOCUMENT EDITOR I am an IBDP high-school student interested in mathematics and science, particularly computer science. I built a side project while trying to explore computer science beyond…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 33,
+      "comments": 12,
+      "url": "https://news.ycombinator.com/item?id=51145721",
+      "externalUrl": "https://vnymay.github.io/Manicule/",
+      "createdUtc": 1798804241,
       "tags": [
         "discussion"
       ],
@@ -149,7 +148,7 @@
       "source": "hackernews",
       "subreddit": "HN",
       "score": 13,
-      "comments": 17,
+      "comments": 18,
       "url": "https://news.ycombinator.com/item?id=51031084",
       "externalUrl": null,
       "createdUtc": 1798071409,
@@ -171,6 +170,38 @@
       "createdUtc": 1797654808,
       "tags": [
         "saas"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51130642",
+      "title": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
+      "excerpt": "Hi HN, I've released version 0.4.0 of my 3D modeler which I discussed last time in  . There are two main desktop platforms supported - macOS and Windows, with tentative support for Ubuntu Linux (Ubuntu 26.04 LTS for…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 11,
+      "comments": 3,
+      "url": "https://news.ycombinator.com/item?id=51130642",
+      "externalUrl": "https://www.adashape.com/",
+      "createdUtc": 1798710917,
+      "tags": [
+        "discussion"
+      ],
+      "quality": 42
+    },
+    {
+      "id": "hn-51008389",
+      "title": "Show HN: CodeExplorer – Local Rust architecture graph",
+      "excerpt": "Hi all, I think my project has finally reached the stage where I'm not embarrassed to talk about it. Why CodeExplorer? I work with large codebases on a regular basis. 100-150 repositories and 5-10M LOC easily. I wanted…",
+      "source": "hackernews",
+      "subreddit": "HN",
+      "score": 11,
+      "comments": 0,
+      "url": "https://news.ycombinator.com/item?id=51008389",
+      "externalUrl": "https://github.com/vmikhailov/code-explorer",
+      "createdUtc": 1797954270,
+      "tags": [
+        "discussion"
       ],
       "quality": 42
     },
@@ -207,71 +238,6 @@
       "quality": 42
     },
     {
-      "id": "hn-51130642",
-      "title": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
-      "excerpt": "Hi HN, I've released version 0.4.0 of my 3D modeler which I discussed last time in  . There are two main desktop platforms supported - macOS and Windows, with tentative support for Ubuntu Linux (Ubuntu 26.04 LTS for…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 10,
-      "comments": 3,
-      "url": "https://news.ycombinator.com/item?id=51130642",
-      "externalUrl": "https://www.adashape.com/",
-      "createdUtc": 1798710917,
-      "tags": [
-        "discussion"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50850112",
-      "title": "We checked 309 \"European\" SaaS products: 84% sit behind a non-EU CDN",
-      "excerpt": "We checked 309 \"European\" SaaS products: 84% sit behind a non-EU CDN",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 10,
-      "comments": 1,
-      "url": "https://news.ycombinator.com/item?id=50850112",
-      "externalUrl": "https://certifiedsovereign.eu/software/guides/state-of-eu-saas-sovereignty-2026-h2/",
-      "createdUtc": 1796977245,
-      "tags": [
-        "saas",
-        "product"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-51008389",
-      "title": "Show HN: CodeExplorer – Local Rust architecture graph",
-      "excerpt": "Hi all, I think my project has finally reached the stage where I'm not embarrassed to talk about it. Why CodeExplorer? I work with large codebases on a regular basis. 100-150 repositories and 5-10M LOC easily. I wanted…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 9,
-      "comments": 0,
-      "url": "https://news.ycombinator.com/item?id=51008389",
-      "externalUrl": "https://github.com/vmikhailov/code-explorer",
-      "createdUtc": 1797954270,
-      "tags": [
-        "discussion"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-50891276",
-      "title": "Show HN: Penultimate, a FOSS note-taking app",
-      "excerpt": "Hi HN, for the past few months I've been working on a note-taking app and wanted to show the progress I've made up until now! Upfront: yes, I let Claude build it, but I've directed quite heavily the overall app design.…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 7,
-      "comments": 0,
-      "url": "https://news.ycombinator.com/item?id=50891276",
-      "externalUrl": "https://github.com/Mischou01/penultimate",
-      "createdUtc": 1797261847,
-      "tags": [
-        "discussion"
-      ],
-      "quality": 42
-    },
-    {
       "id": "hn-51019822",
       "title": "Show HN: SaaSHub – Software Alternatives and Reviews",
       "excerpt": "Open-source (MIT), local-first desktop IDE to run, test and debug AI-generated code: 45 languages, API client, debugger, Database Studio, Kafka, Docker Lab and a local MCP server. No account, cloud or telemetry.",
@@ -300,23 +266,6 @@
       "createdUtc": 1798471515,
       "tags": [
         "ai"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-51105807",
-      "title": "Show HN: Gamingcouch.com a year later, party games with phones as controllers",
-      "excerpt": "Hi HN! Last December I posted GamingCouch.com here (  ) and the feedback from you shaped a lot of what we did this year. Before the HN post we had just a tiny amount of players, mostly friends and family, so it was the…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 6,
-      "comments": 0,
-      "url": "https://news.ycombinator.com/item?id=51105807",
-      "externalUrl": "https://play.gamingcouch.com/",
-      "createdUtc": 1798560985,
-      "tags": [
-        "growth",
-        "startup"
       ],
       "quality": 42
     },
