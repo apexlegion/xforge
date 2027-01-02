@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:16:09.184Z",
+  "updatedAt": "2027-01-02T04:56:17.916Z",
   "source": "reddit+hackernews",
   "sources": [
     "reddit",
@@ -11,7 +11,7 @@
     "r/indiehackers",
     "r/smallbusiness"
   ],
-  "count": 20,
+  "count": 19,
   "signals": [
     {
       "id": "hn-50975131",
@@ -88,22 +88,6 @@
       "url": "https://news.ycombinator.com/item?id=51101657",
       "externalUrl": "https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/",
       "createdUtc": 1798540199,
-      "tags": [
-        "bootstrap"
-      ],
-      "quality": 42
-    },
-    {
-      "id": "hn-51017780",
-      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-      "excerpt": "If you're interested in the lore: I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed…",
-      "source": "hackernews",
-      "subreddit": "HN",
-      "score": 20,
-      "comments": 13,
-      "url": "https://news.ycombinator.com/item?id=51017780",
-      "externalUrl": "https://github.com/zachgrayio/freehands",
-      "createdUtc": 1797994831,
       "tags": [
         "bootstrap"
       ],
